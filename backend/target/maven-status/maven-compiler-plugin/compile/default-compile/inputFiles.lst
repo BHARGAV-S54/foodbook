@@ -1,4 +1,5 @@
 D:\foodbook\backend\src\main\java\com\foodbook\model\dto\order\OrderPageResponse.java
+D:\foodbook\backend\src\main\java\com\foodbook\model\enums\OrderStatus.java
 D:\foodbook\backend\src\main\java\com\foodbook\security\CustomUserDetailsService.java
 D:\foodbook\backend\src\main\java\com\foodbook\model\dto\auth\LoginRequest.java
 D:\foodbook\backend\src\main\java\com\foodbook\model\dto\auth\UserDTO.java
@@ -17,6 +18,7 @@ D:\foodbook\backend\src\main\java\com\foodbook\repository\UserRepository.java
 D:\foodbook\backend\src\main\java\com\foodbook\model\dto\ReviewRequest.java
 D:\foodbook\backend\src\main\java\com\foodbook\security\JwtAuthenticationFilter.java
 D:\foodbook\backend\src\main\java\com\foodbook\model\dto\restaurant\RestaurantPageResponse.java
+D:\foodbook\backend\src\main\java\com\foodbook\model\enums\Role.java
 D:\foodbook\backend\src\main\java\com\foodbook\repository\ReviewRepository.java
 D:\foodbook\backend\src\main\java\com\foodbook\config\DataInitializer.java
 D:\foodbook\backend\src\main\java\com\foodbook\repository\CartRepository.java
@@ -36,8 +38,10 @@ D:\foodbook\backend\src\main\java\com\foodbook\controller\CartController.java
 D:\foodbook\backend\src\main\java\com\foodbook\model\dto\cart\UpdateCartItemRequest.java
 D:\foodbook\backend\src\main\java\com\foodbook\repository\OrderItemRepository.java
 D:\foodbook\backend\src\main\java\com\foodbook\model\dto\order\OrderDTO.java
+D:\foodbook\backend\src\main\java\com\foodbook\model\enums\PaymentMethod.java
 D:\foodbook\backend\src\main\java\com\foodbook\config\SecurityConfig.java
 D:\foodbook\backend\src\main\java\com\foodbook\model\dto\cart\CartDTO.java
+D:\foodbook\backend\src\main\java\com\foodbook\model\enums\PriceRange.java
 D:\foodbook\backend\src\main\java\com\foodbook\repository\PromoCodeRepository.java
 D:\foodbook\backend\src\main\java\com\foodbook\model\entity\PromoCode.java
 D:\foodbook\backend\src\main\java\com\foodbook\model\entity\Order.java
@@ -68,6 +72,7 @@ D:\foodbook\backend\src\main\java\com\foodbook\model\dto\auth\AuthResponse.java
 D:\foodbook\backend\src\main\java\com\foodbook\controller\ReviewController.java
 D:\foodbook\backend\src\main\java\com\foodbook\repository\AddressRepository.java
 D:\foodbook\backend\src\main\java\com\foodbook\service\OrderService.java
+D:\foodbook\backend\src\main\java\com\foodbook\model\enums\DiscountType.java
 D:\foodbook\backend\src\main\java\com\foodbook\security\UserPrincipal.java
 D:\foodbook\backend\src\main\java\com\foodbook\model\dto\restaurant\CategoryDTO.java
 D:\foodbook\backend\src\main\java\com\foodbook\model\dto\restaurant\MenuItemDTO.java
