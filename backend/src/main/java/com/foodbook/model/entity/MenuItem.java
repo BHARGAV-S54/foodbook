@@ -24,7 +24,7 @@ public class MenuItem {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
 
-    @ManyToOne(fetch = FetchType.LAZY)
+    @ManyToOne(fetch = FetchType.EAGER)
     @JoinColumn(name = "category_id", nullable = false)
     private Category category;
 
@@ -54,6 +54,9 @@ public class MenuItem {
 
     @Column(name = "prep_time_minutes")
     private Integer prepTimeMinutes;
+
+    @Column(name = "display_order")
+    private Integer displayOrder;
 
     @CreationTimestamp
     @Column(name = "created_at", updatable = false)

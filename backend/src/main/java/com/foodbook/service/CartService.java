@@ -43,7 +43,7 @@ public class CartService {
     @Transactional
     public CartDTO addToCart(AddToCartRequest request) {
         User user = authService.getCurrentUserEntity();
-        MenuItem menuItem = menuItemRepository.findById(request.getMenuItemId())
+        MenuItem menuItem = menuItemRepository.findByIdWithCategoryAndRestaurant(request.getMenuItemId())
                 .orElseThrow(() -> new ResourceNotFoundException("MenuItem", "id", request.getMenuItemId()));
 
         if (!menuItem.getIsAvailable()) {

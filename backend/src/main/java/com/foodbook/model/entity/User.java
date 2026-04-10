@@ -1,5 +1,6 @@
 package com.foodbook.model.entity;
 
+import com.foodbook.model.enums.Role;
 import jakarta.persistence.*;
 import lombok.AllArgsConstructor;
 import lombok.Builder;

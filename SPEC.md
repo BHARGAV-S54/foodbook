@@ -13,7 +13,7 @@
 - **Framework:** Spring Boot 3.2.x
 - **Language:** Java 17+
 - **Build Tool:** Maven
-- **Database:** H2 (In-memory for development)
+- **Database:** MySQL 8.0
 - **ORM:** Spring Data JPA / Hibernate
 - **Security:** Spring Security with JWT Authentication
 - **API Documentation:** SpringDoc OpenAPI (Swagger)

@@ -1,5 +1,6 @@
 package com.foodbook.model.dto.order;
 
+import com.foodbook.model.dto.address.AddressDTO;
 import com.foodbook.model.enums.OrderStatus;
 import com.foodbook.model.enums.PaymentMethod;
 import com.foodbook.model.enums.PaymentStatus;

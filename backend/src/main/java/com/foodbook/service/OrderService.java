@@ -109,7 +109,7 @@ public class OrderService {
 
         List<OrderItem> orderItems = cartItems.stream()
                 .map(cartItem -> OrderItem.builder()
-                        .order(order)
+                        .order(null)
                         .menuItem(cartItem.getMenuItem())
                         .itemName(cartItem.getMenuItem().getName())
                         .quantity(cartItem.getQuantity())
@@ -119,6 +119,9 @@ public class OrderService {
                 .collect(Collectors.toList());
 
         order.setOrderItems(orderItems);
+        for (OrderItem item : orderItems) {
+            item.setOrder(order);
+        }
 
         if (request.getPaymentMethod() == com.foodbook.model.enums.PaymentMethod.ONLINE) {
             order.setPaymentStatus(PaymentStatus.PAID);

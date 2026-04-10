@@ -44,7 +44,9 @@ export function CartProvider({ children }) {
       dispatch({ type: 'SET_CART', payload: response.data.data });
       return true;
     } catch (error) {
-      dispatch({ type: 'SET_ERROR', payload: error.message });
+      const message = error.response?.data?.message || error.message || 'Failed to add item to cart';
+      dispatch({ type: 'SET_ERROR', payload: message });
+      console.error('Add to cart error:', error.response?.data || error.message);
       return false;
     }
   };
@@ -56,7 +58,8 @@ export function CartProvider({ children }) {
       dispatch({ type: 'SET_CART', payload: response.data.data });
       return true;
     } catch (error) {
-      dispatch({ type: 'SET_ERROR', payload: error.message });
+      const message = error.response?.data?.message || error.message || 'Failed to update cart';
+      dispatch({ type: 'SET_ERROR', payload: message });
       return false;
     }
   };
@@ -68,7 +71,8 @@ export function CartProvider({ children }) {
       dispatch({ type: 'SET_CART', payload: response.data.data });
       return true;
     } catch (error) {
-      dispatch({ type: 'SET_ERROR', payload: error.message });
+      const message = error.response?.data?.message || error.message || 'Failed to remove item';
+      dispatch({ type: 'SET_ERROR', payload: message });
       return false;
     }
   };
@@ -80,7 +84,8 @@ export function CartProvider({ children }) {
       dispatch({ type: 'CLEAR_CART' });
       return true;
     } catch (error) {
-      dispatch({ type: 'SET_ERROR', payload: error.message });
+      const message = error.response?.data?.message || error.message || 'Failed to clear cart';
+      dispatch({ type: 'SET_ERROR', payload: message });
       return false;
     }
   };
